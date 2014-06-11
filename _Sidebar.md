@@ -1,6 +1,5 @@
 **Contents**:
 * [[Home]]
-* [[Goals and Motivation]]
 * [[Downloads and installation]]
 * [[Getting started]]
 * [[Tutorial]]
