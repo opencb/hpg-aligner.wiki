@@ -1,9 +1,10 @@
 **Contents**:
 * [[Home]]
 * [[Goals and Motivation]]
-* [[Download and installation]]
+* [[Downloads and installation]]
 * [[Getting started]]
 * [[Tutorial]]
+* [[Developers' corner]]
 * [[Results and benchmarks]]
 * [[Releases and roadmap]]
 * [[Related publications]]
