@@ -1,0 +1,18 @@
+# Releases
+
+Most significant past releases and features are described below.
+
+## v2.0 (2014)
+The main change in this release was a new index implementation based on **_Suffix Arrays (SA)_**, this allowed a much higher performance at the cost of a higher memory consumption which is affordable by current high-end nodes.
+Other significant improvements in this release include a much higher sensitivity and specificity by improving the alignment quality and the possibility of aligning reads with adaptors.
+
+## v1.0 (2012-2013)
+This first stable release focused in the design and implementation of HPC libraries, such as SSE4 version of Smith-Waterman, for building a high-quality NGS aligner.
+The index used in first release was **_Burrows-Wheeler Transform (BWT)_**, this allowed to achieve a very good performance while keeping the memory footprint small.
+
+# Roadmap
+
+Right now we are actively working on other features aimed to **v2.1** version due to Q4 2014
+
+## Coming features
+WIP
