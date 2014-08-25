@@ -6,4 +6,4 @@
 * [[Developers' corner]]
 * [[Results and benchmarks]]
 * [[Releases and roadmap]]
-* [[Related publications]]
+* [[Publications and news]]
