@@ -10,10 +10,10 @@ and two commmands to align reads into the reference genome depending on the inpu
 
 The following sections describe the parameters used by each command.
 
-#### The _build-bwt-index_ command
+### The _build-bwt-index_ command
 HPG Aligner is the fastest tool creating index, we use multicore to speed up this process. Depending on the size of reference genome, the index creation may need a lot of memory.
 
-  ./hpg-aligner build-bwt-index
+`./hpg-aligner build-bwt-index`
 
 The command line options for the _build-bwt-index_ command are:
   
