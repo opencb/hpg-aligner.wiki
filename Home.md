@@ -12,3 +12,14 @@ Both algorithms have been implemented taking advantage of new computing hardware
 * rna: RNA-seq mapping
 
 A third command build-index is available to build the indexes for BWT.
+
+====== Goals ======
+
+==== High sensitivity ====
+a highly sensitive NGS read mapper, many of current solutions fail to map reads containing many mismatches, indels or introns
+
+==== High performance ====
+a High-Performance Computing (HPC) solution that performs very fast with a low memory footprint, to achieve this, we make use of multi-core CPUs, SIMD registers and GPUs
+
+==== Open-source development ====
+provide to the community with a open source solution where more people can contribute to the software development through a GitHub server
