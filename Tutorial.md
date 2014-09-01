@@ -79,7 +79,7 @@ Architecture options:
     --read-batch-size=<int>                                 Batch size for reading
   
 
-### The _rna_ command =====
+### The _rna_ command
 
 For alignment of RNA sequences:
 
