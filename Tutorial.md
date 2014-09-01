@@ -18,11 +18,9 @@ The following sections describe the parameters used by each command.
 
 The command line options for the _build-bwt-index_ command are:
   
-`-g, --ref-genome=<file>       Reference genome`
-
-`-i, --bwt-index=<directory>   BWT directory name`
-
-`-r, --index-ratio=<int>       BWT index ratio of compression`
+    -g, --ref-genome=<file>       Reference genome
+    -i, --bwt-index=<directory>   BWT directory name
+    -r, --index-ratio=<int>       BWT index ratio of compression
 
 ### The _build-sa-index_ command
 
@@ -30,51 +28,56 @@ The command line options for the _build-bwt-index_ command are:
 
 The command line options for the _build-sa-index_ command are:
   
-`-g, --ref-genome=<file>       Reference genome`
-
-`-i, --bwt-index=<directory>   SA directory name`
+    -g, --ref-genome=<file>       Reference genome
+    -i, --bwt-index=<directory>   SA directory name
 
 ### The _dna_ command
 
 For alignment of DNA sequences:
 
-  ./hpg-aligner dna 
+`./hpg-aligner dna `
   
 General options:
   
-  -f, --fq, --fastq=<file>                                Reads file input
-  -i, --bwt-index=<file>                                  BWT directory name
-  -o, --outdir=<file>                                     Output directory
-  --prefix=<string>                                       File prefix name
+`-f, --fq, --fastq=<file>                                Reads file input`
+
+`-i, --bwt-index=<file>                                  BWT directory name`
+
+`-o, --outdir=<file>                                     Output directory`
+
+`--prefix=<string>                                       File prefix name`
   
 Pair mode options:
   
-  --fq2, --fastq2=<file>                                  Reads file input #2 (for paired mode)
-  --paired-mode=<int>                                     Pair mode: 0 = single-end, 1 = paired-end, 2 = mate-pair [Default 0]
-  --paired-min-distance=<int>                             Minimum distance between pairs
-  --paired-max-distance=<int>                             Maximum distance between pairs
+`--fq2, --fastq2=<file>                                  Reads file input #2 (for paired mode)`
+
+`--paired-mode=<int>                                     Pair mode: 0 = single-end, 1 = paired-end, 2 = mate-pair [Default 0]`
+
+`--paired-min-distance=<int>                             Minimum distance between pairs`
+
+`--paired-max-distance=<int>                             Maximum distance between pairs`
 
 Report options:
   
-  --report-all                                            Report all alignments
-  --report-n-best=<int>                                   Report the <n> best alignments
-  --report-n-hits=<int>                                   Report <n> hits
-  --report-only-paired                                    Report only proper paired alignments
-  --report-best                                           Report all alignments with the best score
-  -l, --log-level=<int>                                   Log debug level
-  -t, --time                                              Timming mode active
-  -s, --stats                                             Statistics mode active
-  -h, --help                                              Help option
+    `--report-all                                            Report all alignments`
+`--report-n-best=<int>                                   Report the <n> best alignments`
+`--report-n-hits=<int>                                   Report <n> hits`
+`--report-only-paired                                    Report only proper paired alignments`
+`--report-best                                           Report all alignments with the best score`
+`-l, --log-level=<int>                                   Log debug level`
+`-t, --time                                              Timming mode active`
+`-s, --stats                                             Statistics mode active`
+`-h, --help                                              Help option`
 
 Seeding options:
   
-  --seed-size=<int>                                       Number of nucleotides in a seed
-  --min-seed-size=<int>                                   Minimum number of nucleotides in a seed
-  --num-seeds=<int>                                       Number of seeds per read
-  --min-num-seeds=<int>                                   Minimum number of seeds to create a CAL (if -1, the maximum will be taken)
-  --max-num-seeds=<int>                                   Maximum number of seeds per read
-  --min-cal-size=<int>                                    Minimum CAL size
-  --cal-flank-size=<int>                                  Flank length for CALs
+--seed-size=<int>                                       Number of nucleotides in a seed
+--min-seed-size=<int>                                   Minimum number of nucleotides in a seed
+--num-seeds=<int>                                       Number of seeds per read
+--min-num-seeds=<int>                                   Minimum number of seeds to create a CAL (if -1, the maximum will be taken)
+--max-num-seeds=<int>                                   Maximum number of seeds per read
+--min-cal-size=<int>                                    Minimum CAL size
+--cal-flank-size=<int>                                  Flank length for CALs
 
 Smith-Waterman options for the gap alignments:
   
