@@ -19,8 +19,20 @@ The following sections describe the parameters used by each command.
 The command line options for the _build-bwt-index_ command are:
   
 `-g, --ref-genome=<file>       Reference genome`
+
 `-i, --bwt-index=<directory>   BWT directory name`
+
 `-r, --index-ratio=<int>       BWT index ratio of compression`
+
+### The _build-sa-index_ command
+
+`./hpg-aligner build-sa-index`
+
+The command line options for the _build-sa-index_ command are:
+  
+`-g, --ref-genome=<file>       Reference genome`
+
+`-i, --bwt-index=<directory>   SA directory name`
 
 ### The _dna_ command
 
