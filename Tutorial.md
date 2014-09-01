@@ -1,21 +1,21 @@
+# Tutorial
 
-====== Tutorial ======
-
-HPG Aligner provides a command to build index files for the reference genome:
-  * //**build-index**// command: to create the index
+HPG Aligner provides two commands to build index files for the reference genome:
+  * _**build-bwt-index**_ command: to create the index based on the Burrows-Wheeler Tranform (BWT)
+  * _**build-sa-index**_ command: to create the index based on suffix arrays (SA)
   
 and two commmands to align reads into the reference genome depending on the input sequences:
-  * //**dna**// command: to map DNA sequences
-  * //**rna**// command: to map RNA-seq
+  * _**dna**_ command: to map DNA sequences
+  * _**rna**_ command: to map RNA-seq
 
 The following sections describe the parameters used by each command.
 
-===== The 'build-index' command =====
+#### The _build-bwt-index_ command
 HPG Aligner is the fastest tool creating index, we use multicore to speed up this process. Depending on the size of reference genome, the index creation may need a lot of memory.
 
-  ./hpg-aligner build-index
+  ./hpg-aligner build-bwt-index
 
-The command line options for the build-index command are:
+The command line options for the _build-bwt-index_ command are:
   
   -g, --ref-genome=<file>       Reference genome
   -i, --bwt-index=<directory>   BWT directory name
