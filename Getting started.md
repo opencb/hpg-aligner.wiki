@@ -1,11 +1,15 @@
 You can learn how to use some of the most important features in this 5-minutes tutorial. It is assumed that you have HPG Aligner installed, otherwise please visit the [Downloads](Downloads-and-installation) section in order to install the binaries or to compile the source code.
 
-# Preparing the environment
+To run this worked example you also need:
 
-# Building the index
+A small FASTQ paired-end dataset from Chromosome 20: test_paired_chr20.tar.gz
+Human chromosome 20 reference sequence: homo_sapiens.grch37.70.dna.chromosome.20.fa.tar.gz
 
-# Aligning
+#### Preparing the environment
 
-## DNA
+#### Building the index
 
-## RNA-seq
+#### DNA Aligning
+
+#### RNA-seq Aligning
+
