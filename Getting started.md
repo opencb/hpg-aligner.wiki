@@ -50,10 +50,11 @@ To map the FASTQ files you need to run the tool with **_dna_** command as the da
     ./hpg-aligner dna -f test_1.fq -i chr20-index -o mapped
 
 The execution should not take too much time as files are small, if you have a multi-core machine you can check that all cores are being used with the _htop_ command. HPG Aligner provides a small report and the output file containing the mappings is located in the folder specified by the _-o_ option (in our case, in the folder _mapped_):
-
+   
 For paired-end mapping, you have to use the option _-f_ for the first mate file, and _-j_ for the second mate file.
 
     ./hpg-aligner dna -f test_1.fq -j test_2.fq -i chr20-index -o mapped
 
+By default, the output file format is SAM, by using the _--bam-format_ option HPG Aligner will save the output format in BAM format, but this option turn the process slower.
 
 #### RNA-seq Aligning
