@@ -55,6 +55,6 @@ For paired-end mapping, you have to use the option _-f_ for the first mate file,
 
     ./hpg-aligner dna -f test_1.fq -j test_2.fq -i chr20-index -o mapped
 
-By default, the output file format is SAM, by using the _--bam-format_ option HPG Aligner will save the output format in BAM format, but this option turn the process slower.
+By default, SAM is the output file format, but you can use the _--bam-format_ option to save the output file in BAM format. However, this option turns the process slower.
 
 #### RNA-seq Aligning
