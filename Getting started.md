@@ -7,6 +7,19 @@ To run this worked example you also need:
 
 #### Preparing the environment
 
+Download compressed FASTQ genomic DNA dataset and human chromosome, then create a folder and uncompress those files:
+
+    mkdir aligner-tutorial
+    tar zxvf test_paired_chr20.tar.gz
+    tar zxvf Homo_sapiens.GRCh37.70.dna.chromosome.20.fa.tar.gz
+
+HPG Aligner binary is assumed to be in the same directory than data in this tutorial, so copy it into the folder. Now you should have these files:
+
+    test_1.fq
+    test_2.fq
+    Homo_sapiens.GRCh37.70.dna.chromosome.20.fa
+
+
 #### Building the index
 
 #### DNA Aligning
