@@ -2,7 +2,7 @@ You can learn how to use some of the most important features in this 5-minutes t
 
 To run this worked example you also need:
 
-* A small FASTQ paired-end dataset from Chromosome 20: test_paired_chr20.tar.gz
+* A small FASTQ paired-end dataset from Chromosome 20: [test_paired_chr20.tar.gz](/wiki/datasets/test_paired_chr20.tar.gz)
 * Human chromosome 20 reference sequence: homo_sapiens.grch37.70.dna.chromosome.20.fa.tar.gz
 
 #### Preparing the environment
