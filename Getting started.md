@@ -23,12 +23,12 @@ HPG Aligner binary is assumed to be in the same directory than data in this tuto
 
 #### Building the index
 
-Before mapping we need to create the index. HPG Aligner is the fastest tool creating index, we use multi-thread implementation to speed up this process, this process may take some time and need a lot memory depending on the size of the genome. You should not have any problem with this chromosome. You need to execute the **_build-sa-index_** command and specify the FASTA genome and the output directory for the index:
+Before mapping we need to create the index. HPG Aligner is the fastest tool creating index, we use multi-thread implementation to speed up this process, this process may take some time and need a lot memory depending on the size of the genome. You should not have any problem with this chromosome. You need to execute the command **_build-sa-index_** and to specify the FASTA genome and the output directory for the index:
 
     mkdir chr20-index
     ./hpg-aligner build-sa-index -g Homo_sapiens.GRCh37.70.dna.chromosome.20.fa 0 -i index-chr20
 
-If the index generation succeeds, you'll have the following files in the _index-chr20_ folder:
+If the index generation succeeds, you'll have the following files in the folder _index-chr20_:
 
     ls -l chr20-index
     dna_compression.bin
@@ -44,12 +44,12 @@ If the index generation succeeds, you'll have the following files in the _index-
 
 #### DNA Aligning
 
-To map the FASTQ files you need to run the tool with **_dna_** command as the dataset contains genomic DNA sequences, the index folder is passed as argument, the default options should provide a good performance, i.e. all available cores will be used to speed up performance. We create a mapped folder to store result:
+To map the FASTQ files you need to run the tool with command **_dna_** as the dataset contains genomic DNA sequences, the index folder is passed as argument, the default options should provide a good performance, i.e. all available cores will be used to speed up performance. We create a folder called _mapped_ to store the results:
 
     mkdir mapped
     ./hpg-aligner dna -f test_1.fq -i chr20-index -o mapped
 
-The execution should not take too much time as files are small, if you have a multi-core machine you can check that all cores are being used with the _htop_ command. HPG Aligner provides a small report and the output file containing the mappings is located in the folder specified by the _-o_ option (in our case, in the folder _mapped_):
+The execution should not take too much time as files are small, if you have a multi-core machine you can check that all cores are being used with the command _htop_. HPG Aligner provides a small report:
 
     ----------------------------------------------
     Loading SA tables...
@@ -68,12 +68,18 @@ The execution should not take too much time as files are small, if you have a mu
     Num. multihit reads: 248
     ----------------------------------------------
 
+The output file containing the resulting mappings is located in the folder specified by the parameter _-o_, in our case, the folder _mapped_:
 
-For paired-end mapping, you have to use the option _-f_ for the first mate file, and _-j_ for the second mate file.
+    ls -l mapped
+    out.sam
+
+As you can see, by default SAM is the output file format, but by using the parameter _--bam-format_ the output format will be BAM. This parameter turns the process slower.
+
+For paired-end mapping, you have to use the parameter_-j_ for the second mate file.
 
     ./hpg-aligner dna -f test_1.fq -j test_2.fq -i chr20-index -o mapped
 
-By default, SAM is the output file format, but you can use the _--bam-format_ option to save the output file in BAM format. This option turns the process slower. To see all available options, type:
+To see all available parameters, type:
 
     ./hpg-aligner -h
 
