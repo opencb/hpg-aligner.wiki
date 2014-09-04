@@ -50,7 +50,25 @@ To map the FASTQ files you need to run the tool with **_dna_** command as the da
     ./hpg-aligner dna -f test_1.fq -i chr20-index -o mapped
 
 The execution should not take too much time as files are small, if you have a multi-core machine you can check that all cores are being used with the _htop_ command. HPG Aligner provides a small report and the output file containing the mappings is located in the folder specified by the _-o_ option (in our case, in the folder _mapped_):
-   
+
+    ----------------------------------------------
+    Loading SA tables...
+    End of loading SA tables in 0.02 min. Done!!
+    ----------------------------------------------
+    Starting mapping...
+    End of mapping in 0.09 min. Done!!
+    ----------------------------------------------
+    Output file        : mapped/out.sam
+
+    Num. reads         : 652309
+    Num. mapped reads  : 593322 (90.96 %)
+    Num. unmapped reads: 58987 (9.04 %)
+
+    Num. mappings      : 593729
+    Num. multihit reads: 248
+    ----------------------------------------------
+
+
 For paired-end mapping, you have to use the option _-f_ for the first mate file, and _-j_ for the second mate file.
 
     ./hpg-aligner dna -f test_1.fq -j test_2.fq -i chr20-index -o mapped
