@@ -10,7 +10,7 @@ If git is not install in your computer, you can try:
 - For Centos and Fedora:
     - yum install git
 
-## Building
+## Installation
 For the most recent HPG Aligner version, choose the 'master' Git branch (both for the hpg-libs and HPG Aligner):
 - cd lib/hpg-libs
 - git checkout master
