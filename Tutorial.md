@@ -117,12 +117,8 @@ Report options:
 Seeding options:
   
     --seed-size=<int>                                       Number of nucleotides in a seed
-    --min-seed-size=<int>                                   Minimum number of nucleotides in a seed
-    --num-seeds=<int>                                       Number of seeds per read
-    --min-num-seeds=<int>                                   Minimum number of seeds to create a CAL (if -1, the maximum will be taken)
-    --max-num-seeds=<int>                                   Maximum number of seeds per read
     --min-cal-size=<int>                                    Minimum CAL size
-    --cal-flank-size=<int>                                  Flank length for CALs
+
 
 Smith-Waterman options for the gap alignments:
   
