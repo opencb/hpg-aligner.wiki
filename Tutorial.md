@@ -112,8 +112,6 @@ Report options:
     --report-only-paired                                    Report only proper paired alignments
     --report-best                                           Report all alignments with the best score
     -l, --log-level=<int>                                   Log debug level
-    -t, --time                                              Timming mode active
-    -s, --stats                                             Statistics mode active
     -h, --help                                              Help option
 
 Seeding options:
