@@ -138,4 +138,3 @@ Architecture options:
   
     --cpu-threads=<int>                                     Number of CPU threads
     --read-batch-size=<int>                                 Batch size for reading
-    --write-batch-size=<int>                                Batch size for writing
