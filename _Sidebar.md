@@ -1,6 +1,6 @@
 **Contents**:
 * [[Home]]
-* [[Download and installation]]
+* [[Download and building]]
 * [[Getting started]]
 * [[Tutorial]]
 * [[Developers' corner]]
