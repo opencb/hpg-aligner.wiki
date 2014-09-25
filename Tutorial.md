@@ -116,7 +116,7 @@ Report options:
 
 Seeding options:
   
-    --seed-size=<int>                                       Number of nucleotides in a seed
+    --seed-size=<int>                                       Number of nucleotides in a seed (only for BWT mode)
     --min-cal-size=<int>                                    Minimum CAL size
 
 
