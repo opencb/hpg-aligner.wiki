@@ -96,6 +96,7 @@ RNA-seq specific options:
   
     --max-intron-size=<int>                                 Maximum intron size
     --min-intron-size=<int>                                 Minimum intron size
+    --min-score=<double>                                    Minimum score for valid mappings
 
 Pair mode options:
   
@@ -126,7 +127,7 @@ Smith-Waterman options for the gap alignments:
     --sw-mismatch=<double>                                  Mismatch value for Smith-Waterman algorithm
     --sw-gap-open=<double>                                  Gap open penalty for Smith-Waterman algorithm
     --sw-gap-extend=<double>                                Gap extend penalty for Smith-Waterman algorithm
-    --sw-min-score=<double>                                 Minimum score for valid mappings
+
   
 Architecture options:
   
