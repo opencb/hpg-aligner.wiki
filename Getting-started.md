@@ -84,3 +84,12 @@ To see all available parameters, type:
     ./hpg-aligner -h
 
 #### RNA-seq Aligning
+
+To map the FASTQ files you need to run the tool with command **_rna_** as the dataset, the index folder is passed as argument, the default options should provide a good performance, i.e. all available cores will be used to speed up performance. We create a folder called _mapped_ to store the results:
+
+    mkdir mapped
+    ./hpg-aligner rna -f test_1.fq -i chr20-index -o mapped
+
+For paired-end mapping, you have to use the parameter_-j_ for the second mate file.
+
+    ./hpg-aligner rna -f test_1.fq -j test_2.fq -i chr20-index -o mapped
