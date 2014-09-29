@@ -75,7 +75,7 @@ The output file containing the resulting mappings is located in the folder speci
 
 As you can see, by default SAM is the output file format, but by using the parameter **_--bam-format_** the output format will be BAM. This parameter turns the process slower.
 
-For paired-end mapping, you have to use the parameter**_-j_** for the second mate file.
+For paired-end mapping, you have to use the parameter _**-j**_ for the second mate file.
 
     ./hpg-aligner dna -f test_1.fq -j test_2.fq -i chr20-index -o mapped
 
