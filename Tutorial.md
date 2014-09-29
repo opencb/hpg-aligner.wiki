@@ -77,6 +77,10 @@ Architecture options:
     --cpu-threads=<int>                                     Number of CPU threads
     --read-batch-size=<int>                                 Batch size for reading
   
+Post-processing options:
+
+    --indel-realignment                                     Indel-based re-alignment
+    --recalibration                                         Base quailty score recalibration
 
 ### The _rna_ command
 
