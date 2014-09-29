@@ -29,9 +29,7 @@ Before mapping, we need to create the index. HPG Aligner is one of the fastest t
     mkdir chr20-index
     ./hpg-aligner build-sa-index -g Homo_sapiens.GRCh37.70.dna.chromosome.20.fa -i chr20-index/
 
-If the index generation succeeds, you'll have the following files in the folder _index-chr20_:
-
-    ls -l chr20-index
+If the index generation succeeds, you'll have the following files in the folder `chr20-index`:
 
     dna_compression.bin
     Homo_sapiens.GRCh37.70.dna.chromosome.20.fa.A
@@ -58,28 +56,45 @@ The execution should not take too much time as files are small, if you have a mu
     End of loading SA tables in 0.02 min. Done!!
     ----------------------------------------------
     Starting mapping...
-    End of mapping in 0.09 min. Done!!
+    End of mapping in 0.03 min. Done!!
     ----------------------------------------------
-    Output file        : mapped/out.sam
+    Output file        : mapped/alignments.sam
 
-    Num. reads         : 652309
-    Num. mapped reads  : 593322 (90.96 %)
-    Num. unmapped reads: 58987 (9.04 %)
+    Num. reads         : 20359
+    Num. mapped reads  : 20357 (99.99 %)
+    Num. unmapped reads: 2 (0.01 %)
 
-    Num. mappings      : 593729
-    Num. multihit reads: 248
+    Num. mappings      : 21106
+    Num. multihit reads: 145
     ----------------------------------------------
 
-The output file containing the resulting mappings is located in the folder specified by the parameter _-o_, in our case, the folder _mapped_:
+The output file containing the resulting mappings is located in the folder specified by the parameter **_-o_**, in our case, the folder _mapped_:
 
     ls -l mapped
     out.sam
 
-As you can see, by default SAM is the output file format, but by using the parameter _--bam-format_ the output format will be BAM. This parameter turns the process slower.
+As you can see, by default SAM is the output file format, but by using the parameter **_--bam-format_** the output format will be BAM. This parameter turns the process slower.
 
-For paired-end mapping, you have to use the parameter_-j_ for the second mate file.
+For paired-end mapping, you have to use the parameter**_-j_** for the second mate file.
 
     ./hpg-aligner dna -f test_1.fq -j test_2.fq -i chr20-index -o mapped
+
+    ----------------------------------------------
+    Loading SA tables...
+    End of loading SA tables in 0.02 min. Done!!
+    ----------------------------------------------
+    Starting mapping...
+    End of mapping in 0.04 min. Done!!
+    ----------------------------------------------
+    Output file        : mapped/alignments.sam
+
+    Num. reads         : 40718
+    Num. mapped reads  : 40717 (100.00 %)
+    Num. unmapped reads: 1 (0.00 %)
+
+    Num. mappings      : 41075
+    Num. multihit reads: 136
+    ----------------------------------------------
 
 To see all available parameters, type:
 
