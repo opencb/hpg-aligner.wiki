@@ -153,7 +153,7 @@ To map the FASTQ files you need to run the tool with command **_rna_** as the da
     Total semi-cannonical splice junctions  :  52 (47.71%)
     +===============================================================+
 
-In addtion to the SAM/BAM output file (_alignments.sam_), the mode RNA generates another file (exact_junctions.bed) containing the junctions found.
+In addtion to the _alignments.sam_ that contains the found mappings, the mode RNA creates the exact_junctions.bed to save the junctions.
 
     head mapped/exact_junctions.bed
 
