@@ -16,5 +16,7 @@ http://dl.acm.org/citation.cfm?id=2488581
 ## 2012
 Torres J. S., Espert I. B., Dominguez A. T., Hernendez V., Medina I., Terraga J., Dopazo J..  2012.  **Using GPUs for the Exact Alignment of Short-Read Genetic Sequences by Means of the Burrows-Wheeler Transform**. IEEE/ACM Transactions on Computational Biology and Bioinformatics (TCBB). 9(4)
 
+http://www.ncbi.nlm.nih.gov/pubmed/22450827
+
 # News
 WIP
