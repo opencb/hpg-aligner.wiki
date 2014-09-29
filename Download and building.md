@@ -29,7 +29,8 @@ To build the HPG Aligner application you need to install in your system:
     * _**curse**_
     * _**gsl**_
     * _**check**_
-* and te applications:
+
+* and the applications:
     * _**gcc**_
     * _**scons**_
 
@@ -49,6 +50,6 @@ Finally, use Scons to build the HPG Aligner application:
 
     scons
 
-The created binary is called _**hpg-aligner**_ and is stored in the folder _bin_:
+If the compliation is successful, the binary _**hpg-aligner**_ will be created in the directory _bin_:
 
     bin/hpg-aligner
