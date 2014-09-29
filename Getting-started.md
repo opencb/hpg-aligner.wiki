@@ -107,6 +107,52 @@ To map the FASTQ files you need to run the tool with command **_rna_** as the da
     mkdir mapped
     ./hpg-aligner rna -f test_1.fq -i chr20-index -o mapped
 
+    +===============================================================+
+    |                           RNA MODE                            |
+    +===============================================================+
+    |      ___  ___  ___                                            |
+    |    \/ H \/ P \/ G \/                                          |
+    |    /\___/\___/\___/\                                          |
+    |      ___  ___  ___  ___  ___  ___  ___                        |
+    |    \/ A \/ L \/ I \/ G \/ N \/ E \/ R \/                      |
+    |    /\___/\___/\___/\___/\___/\___/\___/\                      |
+    |                                                               |
+    +===============================================================+
+
+    Load Genome Status
+    [||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||] 100%
+
+    Mapping Status (First Phase)
+    |||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||] 100%
+
+    Mapping Status (Second Phase)
+    |||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||] 100%
+
+    +===============================================================+
+    |                        GLOBAL STATISTICS                      |
+    +===============================================================+
+    Loading Time (s)      : 0.92 (s)
+    Alignment Time (s)    : 0.24 (s)
+    Total Time (s)        : 1.16 (s)
+    +===============================================================+
+    Total Reads Processed : 20359
+    +===============================================================+
+    Total Reads Mapped in First State   : 13192 (64.80%)
+    +-------------------------------------------+-------------------+
+    Total Reads Mapped in Second State  : 7167 (35.20%)
+    +-------------------------------------------+-------------------+
+    Total Reads Mapped                   : 20279 (99.61%)
+    Total Reads Unmapped                 : 80 (0.39%)
+    Total Reads with one alignment       : 20127 (98.86%)
+    Total Reads with multiple alignment  : 152 (0.75%)
+    +===============================================================+
+    |    S P L I C E    J U N C T I O N S    S T A T I S T I C S    |
+    +===============================================================+
+    Total splice junctions                  :  109
+    Total cannonical splice junctions       :  57 (52.29%)
+    Total semi-cannonical splice junctions  :  52 (47.71%)
+    +===============================================================+
+
 For paired-end mapping, use the parameter _**-j**_:
 
     ./hpg-aligner rna -f test_1.fq -j test_2.fq -i chr20-index -o mapped
