@@ -153,6 +153,21 @@ To map the FASTQ files you need to run the tool with command **_rna_** as the da
     Total semi-cannonical splice junctions  :  52 (47.71%)
     +===============================================================+
 
+In addtion to the SAM/BAM output file (_alignments.sam_), the mode RNA generates another file (exact_junctions.bed) containing the junctions found.
+
+    head mapped/exact_junctions.bed
+
+    1	788280	902890	JUNCTION_0	1	+	GC-AG
+    1	2098272	2165953	JUNCTION_1	1	+	GT-AG
+    1	2140550	2387339	JUNCTION_2	1	+	GC-AG
+    1	2203605	2244638	JUNCTION_3	1	+	GC-AG
+    1	2456314	2511821	JUNCTION_4	1	+	GC-AG
+    1	2572619	2581286	JUNCTION_5	1	+	GT-AG
+    1	2629112	2629360	JUNCTION_6	1	+	GT-AG
+    1	2662365	2765776	JUNCTION_7	1	+	GT-AG
+    1	2890164	2927429	JUNCTION_8	1	+	GT-AG
+    1	2970031	3038288	JUNCTION_9	1	+	GT-AG
+
 For paired-end mapping, use the parameter _**-j**_:
 
     ./hpg-aligner rna -f test_1.fq -j test_2.fq -i chr20-index -o mapped
