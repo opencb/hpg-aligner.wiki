@@ -1,4 +1,4 @@
-You can learn how to use some of the most important features in this 5-minutes tutorial. It is assumed that you have HPG Aligner installed, otherwise please visit the [Downloads](Downloads-and-installation) section in order to install the binaries or to compile the source code. This tutorial uses the **HPG Aligner version 2.1**, command lines and parameters for other HPG Aligner versions can differ slightly.
+You can learn how to use some of the most important features in this 5-minutes tutorial. It is assumed that you have HPG Aligner installed, otherwise please visit the [Downloads](Downloads-and-installation) section in order to install the binaries or to compile the source code. This tutorial uses the most recent version of HPG Aligner, command lines and parameters for other versions can differ slightly.
 
 To run this worked example you also need:
 
