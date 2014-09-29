@@ -39,6 +39,6 @@ Finally, use Scons to build the HPG Aligner application:
 
     scons
 
-The created binary is called _**hpg-aligner**_ and is stored in the folder _bin_
+The created binary is called _**hpg-aligner**_ and is stored in the folder _bin_:
 
     bin/hpg-aligner
