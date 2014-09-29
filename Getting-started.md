@@ -32,6 +32,7 @@ Before mapping, we need to create the index. HPG Aligner is one of the fastest t
 If the index generation succeeds, you'll have the following files in the folder _index-chr20_:
 
     ls -l chr20-index
+
     dna_compression.bin
     Homo_sapiens.GRCh37.70.dna.chromosome.20.fa.A
     Homo_sapiens.GRCh37.70.dna.chromosome.20.fa.CHROM
