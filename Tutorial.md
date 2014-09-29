@@ -2,8 +2,8 @@
 
 HPG Aligner provides two commands to build index files for the reference genome. HPG Aligner is the fastest tool creating index, we use multicore to speed up this process. Depending on the size of reference genome, the index creation may need a lot of memory. The commands to build the index are:
 
-  * _**build-bwt-index**_ command: to create the index based on the Burrows-Wheeler Tranform (BWT)
   * _**build-sa-index**_ command: to create the index based on suffix arrays (SA)
+  * _**build-bwt-index**_ command: to create the index based on the Burrows-Wheeler Tranform (BWT)
   
 and two commmands to align reads into the reference genome depending on the input sequences:
 
@@ -11,6 +11,15 @@ and two commmands to align reads into the reference genome depending on the inpu
   * _**rna**_ command: to map RNA-seq
 
 The following sections describe the parameters used by each command.
+
+### The _build-sa-index_ command
+
+    ./hpg-aligner build-sa-index
+
+The command line options for the _build-sa-index_ command are:
+  
+    -g, --ref-genome=<file>       Reference genome
+    -i, --bwt-index=<directory>   SA directory name
 
 ### The _build-bwt-index_ command
 
@@ -21,15 +30,6 @@ The command line options for the _build-bwt-index_ command are:
     -g, --ref-genome=<file>       Reference genome
     -i, --bwt-index=<directory>   BWT directory name
     -r, --index-ratio=<int>       BWT index ratio of compression
-
-### The _build-sa-index_ command
-
-    ./hpg-aligner build-sa-index
-
-The command line options for the _build-sa-index_ command are:
-  
-    -g, --ref-genome=<file>       Reference genome
-    -i, --bwt-index=<directory>   SA directory name
 
 ### The _dna_ command
 
@@ -46,8 +46,7 @@ General options:
   
 Pair mode options:
   
-    --fq2, --fastq2=<file>                                  Reads file input #2 (for paired mode)
-    --paired-mode=<int>                                     Pair mode: 0 = single-end, 1 = paired-end, 2 = mate-pair [Default 0]
+    -j, --fq2, --fastq2=<file>                                  Reads file input #2 (for paired mode)
     --paired-min-distance=<int>                             Minimum distance between pairs
     --paired-max-distance=<int>                             Maximum distance between pairs
 
@@ -78,6 +77,10 @@ Architecture options:
     --cpu-threads=<int>                                     Number of CPU threads
     --read-batch-size=<int>                                 Batch size for reading
   
+Post-processing options:
+
+    --indel-realignment                                     Indel-based re-alignment
+    --recalibration                                         Base quailty score recalibration
 
 ### The _rna_ command
 
@@ -96,11 +99,11 @@ RNA-seq specific options:
   
     --max-intron-size=<int>                                 Maximum intron size
     --min-intron-size=<int>                                 Minimum intron size
+    --min-score=<int>                                    Minimum score for valid mappings
 
 Pair mode options:
   
     --fq2, --fastq2=<file>                                  Reads file input #2 (for paired mode)
-    --paired-mode=<int>                                     Pair mode: 0 = single-end, 1 = paired-end, 2 = mate-pair [Default 0]
     --paired-min-distance=<int>                             Minimum distance between pairs
     --paired-max-distance=<int>                             Maximum distance between pairs
 
@@ -112,19 +115,13 @@ Report options:
     --report-only-paired                                    Report only proper paired alignments
     --report-best                                           Report all alignments with the best score
     -l, --log-level=<int>                                   Log debug level
-    -t, --time                                              Timming mode active
-    -s, --stats                                             Statistics mode active
     -h, --help                                              Help option
 
 Seeding options:
   
-    --seed-size=<int>                                       Number of nucleotides in a seed
-    --min-seed-size=<int>                                   Minimum number of nucleotides in a seed
-    --num-seeds=<int>                                       Number of seeds per read
-    --min-num-seeds=<int>                                   Minimum number of seeds to create a CAL (if -1, the maximum will be taken)
-    --max-num-seeds=<int>                                   Maximum number of seeds per read
+    --seed-size=<int>                                       Number of nucleotides in a seed (only for BWT mode)
     --min-cal-size=<int>                                    Minimum CAL size
-    --cal-flank-size=<int>                                  Flank length for CALs
+
 
 Smith-Waterman options for the gap alignments:
   
@@ -132,10 +129,9 @@ Smith-Waterman options for the gap alignments:
     --sw-mismatch=<double>                                  Mismatch value for Smith-Waterman algorithm
     --sw-gap-open=<double>                                  Gap open penalty for Smith-Waterman algorithm
     --sw-gap-extend=<double>                                Gap extend penalty for Smith-Waterman algorithm
-    --sw-min-score=<double>                                 Minimum score for valid mappings
+
   
 Architecture options:
   
     --cpu-threads=<int>                                     Number of CPU threads
     --read-batch-size=<int>                                 Batch size for reading
-    --write-batch-size=<int>                                Batch size for writing
