@@ -30,5 +30,7 @@ Benchmarks were performed in a high-end machine with two hexa-core Intel Xeon E5
 
 The program Beers was used to simulate single-end and paired-end reads from the human genome (Ensembl73 built upon GRCh37). We generated datasets with 10 million reads of lengths of 50, 75, 100, 150, 250 and 400 base pairs (bps). The datasets contain a 0.1% of mutations (option ‘-error 0.001’), 1% of mutations (option ‘-error 0.01’) and 2% of mutations (option ‘-error 0.02’). In both configurations, the indel rate was set in 0.0005 (default value). 
 
+This results were obtined by HPG Aligner in BWT mode.
+
 Mapping times for RNA sequences (single-end mode)
 ![Mapping times for RNA sequences (single-end)](https://github.com/opencb/hpg-aligner/wiki/images/Beers.rna.jpg)
