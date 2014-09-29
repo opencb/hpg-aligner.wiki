@@ -2,8 +2,8 @@
 
 HPG Aligner provides two commands to build index files for the reference genome. HPG Aligner is the fastest tool creating index, we use multicore to speed up this process. Depending on the size of reference genome, the index creation may need a lot of memory. The commands to build the index are:
 
-  * _**build-bwt-index**_ command: to create the index based on the Burrows-Wheeler Tranform (BWT)
   * _**build-sa-index**_ command: to create the index based on suffix arrays (SA)
+  * _**build-bwt-index**_ command: to create the index based on the Burrows-Wheeler Tranform (BWT)
   
 and two commmands to align reads into the reference genome depending on the input sequences:
 
