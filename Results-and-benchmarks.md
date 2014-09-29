@@ -22,3 +22,10 @@ The program dwgsim 0.1.10 from the SAMtools was used to simulate single-end and 
 ![Mapping times for DNA sequences (single-end mode)](https://github.com/opencb/hpg-aligner/wiki/images/single.end.dna.mapping.times.jpg)
 
 ![Mapping times for DNA sequences (paired-end)](https://github.com/opencb/hpg-aligner/wiki/images/paired.end.dna.mapping.times.jpg)
+
+
+## RNA read alignment
+
+Benchmarks were performed in a high-end machine with two hexa-core Intel Xeon E5645 2.40GHz CPUs and 48GB of memory. All executions were done using the 12 cores available and memory use was monitored. Benchmark results comparing HPG Aligner 2.0, STAR, Mapsplice 2 and Tophat 2 + Bowtie 2.
+
+![Mapping times for RNA sequences (single-end)](https://github.com/opencb/hpg-aligner/wiki/images/Beers.rna.pdf)
