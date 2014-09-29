@@ -50,6 +50,6 @@ Finally, use Scons to build the HPG Aligner application:
 
     scons
 
-If the compliation is successful, the binary _**hpg-aligner**_ will be created in the directory _bin_:
+If the compliation succeeds, the binary _**hpg-aligner**_ will be created in the directory _bin_:
 
     bin/hpg-aligner
