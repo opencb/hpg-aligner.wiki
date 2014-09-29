@@ -1,7 +1,7 @@
 ## Download
 In order to download the project from the repository, you need to install _**git**_ in your system.
 * To install _**git**_ in Ubuntu and Debian systems, run:
-    `apt-get install git`
+    * `apt-get install git`
 
 * To install _**git**_ in Centos and Fedora systems, run:
     `yum install git`
