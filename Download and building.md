@@ -1,19 +1,16 @@
 ## Download
-You can download the project by invoking the following commands:
+You can download the project from the repository you need to install _**git**_ in your system.
+* For Ubuntu and Debian, you:
+    `apt-get install git`
+
+* For Centos and Fedora
+    `yum install git'
+
+Once _**git**_ installed, you download the project by by invoking the following _git_ commands:
 
     git clone https://github.com/opencb/hpg-aligner.git
     cd hpg-aligner
     git submodule update --init
-
-If git is not install in your computer, you can try:
-
-For Ubuntu and Debian
-
-    apt-get install git
-
-For Centos and Fedora
-
-    yum install git
 
 ## Building
 For the most recent HPG Aligner version, choose the 'master' Git branch (both for the hpg-libs and HPG Aligner):
