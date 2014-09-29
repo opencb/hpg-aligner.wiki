@@ -23,15 +23,15 @@ For a HPG Aligner's stable version, choose the git branch _master_, both for hpg
 
 To build the HPG Aligner application you need to install in your system:
 * the libraries:
-    * zlib
-    * curl
-    * xml
-    * curse
-    * gsl
-    * check
+    * _**zlib**_
+    * _**curl**_
+    * _**xml**_
+    * _**curse**_
+    * _**gsl**_
+    * _**check**_
 * and te applications:
-    * gcc
-    * scons
+    * _**gcc**_
+    * _**scons**_
 
 For Ubuntu and Debian, you can install them using the following commands:
 
