@@ -7,7 +7,6 @@ The main change in this release was a new index implementation based on **_Suffi
 Other significant improvements in this release include a much higher sensitivity and specificity by improving the alignment quality and the possibility of aligning reads with adaptors. HPG Aligner also performs an indel realignment of mappings and a base quality score recalibration.
 
 * [Ubuntu 14.04 LTS x86_64](bin/hpg-aligner-Ubuntu_14.04_LTS-x86_64)
-* [Debian 7.6.0 x86_64](bin/hpg-aligner-Debian_7.6.0-x86_64)
 * [Centos 6.5 x86_64](bin/hpg-aligner-Centos_6.5-x86_64)
 * [Centos 7.0 x86_64](bin/hpg-aligner-Centos_7.0-x86_64)
 
