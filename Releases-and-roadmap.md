@@ -1,6 +1,6 @@
 # Releases
 
-Most significant past releases and features are described below.
+Here you will find the binary of HPG Aligner for Debian, Ubuntu, Fedora and Centos distributions. Most significant past releases and features are described below.
 
 ## v2.0 (_2014_)
 The main change in this release was a new index implementation based on **_Suffix Arrays (SA)_**, this allowed a much higher performance at the cost of a higher memory consumption which is affordable by current high-end nodes.
