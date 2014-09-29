@@ -1,5 +1,5 @@
 ## Download
-In order to download the project from the repository, you need to install _**git**_ in your system.
+In order to download the project from the GitHub repository, you need to install _**git**_ in your system.
 * To install _**git**_ in Ubuntu and Debian systems, run:
     `apt-get install git`
 
