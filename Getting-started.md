@@ -12,21 +12,22 @@ Create a folder and download there the compressed FASTQ genomic DNA dataset and 
     mkdir tutorial
     cd tutorial
     tar zxvf test_paired_chr20.tar.gz
-    tar zxvf homo_sapiens.GRCh37.70.dna.chromosome.20.fa.tar.gz
+    tar zxvf homo_sapiens.grch37.70.dna.chromosome.20.fa.tar.gz
 
 HPG Aligner binary is assumed to be in the same directory than data in this tutorial, so copy it into the folder. Now you should have these files:
 
     test_1.fq
     test_2.fq
     Homo_sapiens.GRCh37.70.dna.chromosome.20.fa
+    hpg-aligner
 
 
 #### Building the index
 
-Before mapping we need to create the index. HPG Aligner is the fastest tool creating index, we use multi-thread implementation to speed up this process, this process may take some time and need a lot memory depending on the size of the genome. You should not have any problem with this chromosome. You need to execute the command **_build-sa-index_** and to specify the FASTA genome and the output directory for the index:
+Before mapping, we need to create the index. HPG Aligner is the fastest tool creating index, we use multi-thread implementation to speed up this process, this process may take some time and need a lot memory depending on the size of the genome. You should not have any problem with this chromosome. You need to execute the command **_build-sa-index_** and to specify the FASTA genome and the output directory for the index:
 
     mkdir chr20-index
-    ./hpg-aligner build-sa-index -g Homo_sapiens.GRCh37.70.dna.chromosome.20.fa 0 -i index-chr20
+    ./hpg-aligner build-sa-index -g Homo_sapiens.GRCh37.70.dna.chromosome.20.fa -i chr20-index/
 
 If the index generation succeeds, you'll have the following files in the folder _index-chr20_:
 
