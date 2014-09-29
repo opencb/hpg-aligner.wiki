@@ -107,6 +107,6 @@ To map the FASTQ files you need to run the tool with command **_rna_** as the da
     mkdir mapped
     ./hpg-aligner rna -f test_1.fq -i chr20-index -o mapped
 
-For paired-end mapping, you have to use the parameter_-j_ for the second mate file.
+For paired-end mapping, use the parameter _**-j**_:
 
     ./hpg-aligner rna -f test_1.fq -j test_2.fq -i chr20-index -o mapped
