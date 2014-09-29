@@ -1,0 +1,20 @@
+## DNA read alignment
+
+Benchmarks were performed in a high-end machine with two hexa-core Intel Xeon E5645 2.40GHz CPUs and 48GB of memory. All executions were done using the 12 cores available and memory use was monitored. Benchmark results comparing HPG Aligner to BWA MEM and Bowtie2.
+
+### Sensitivity and specificity
+
+To study sensitiviy and specificty, we use wgsim with the lastes update wgsim_eval.pl to generate a ROC-like curve.
+
+![Mapping times for DNA sequences (single-end mode)](https://github.com/opencb/hpg-aligner/wiki/images/_125nt_e0.001_m0.001_i0.15.bwa.hpg.bowtie2.jpg)
+
+![Mapping times for DNA sequences (single-end mode)](https://github.com/opencb/hpg-aligner/wiki/images/_125nt_e0.001_m0.01_i0.15.bwa.hpg.bowtie2.jpg)
+
+
+### Mapping times
+
+The program dwgsim 0.1.10 from the SAMtools was used to simulate single-end and paired-end reads from the human genome (Ensembl73 built upon GRCh37). The program dwgsim was run  in ‘Illumina’ mode to generate datasets with 40 million reads of lengths of 100, 150, 400, 800, 2000 and 5000 base pairs (bps). We generated a high quality dataset containing 0.1% of mutations (option ‘-r 0.001’) and a second dataset with higher proportion of mutations (1% per read with option ‘-r 0.01’). In both configurations, 10% of these mutations were indels (option ‘-R 0.1’), and 30% of these indels are extended with option -X 0.30’. In addition to the mutation rate, dwgsim reproduces errors of the sequencer (-e FLOAT per base/color/flow error rate of the first read [from 0.020 to 0.020 by 0.000]). Finally, the maximum of N’s was set to 2 (option ‘-n 2’). 
+
+![Mapping times for DNA sequences (single-end mode)](https://github.com/opencb/hpg-aligner/wiki/images/single.end.dna.mapping.times.jpg)
+
+![Mapping times for DNA sequences (paired-end)](https://github.com/opencb/hpg-aligner/wiki/images/paired.end.dna.mapping.times.jpg)
