@@ -9,10 +9,10 @@ To run this worked example you also need:
 
 Create a folder and download there the compressed FASTQ genomic DNA dataset and human chromosome, then uncompress those files:
 
-    mkdir aligner-tutorial
-    cd aligner-tutorial
+    mkdir tutorial
+    cd tutorial
     tar zxvf test_paired_chr20.tar.gz
-    tar zxvf Homo_sapiens.GRCh37.70.dna.chromosome.20.fa.tar.gz
+    tar zxvf homo_sapiens.GRCh37.70.dna.chromosome.20.fa.tar.gz
 
 HPG Aligner binary is assumed to be in the same directory than data in this tutorial, so copy it into the folder. Now you should have these files:
 
