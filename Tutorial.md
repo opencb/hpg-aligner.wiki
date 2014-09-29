@@ -40,7 +40,8 @@ For alignment of DNA sequences:
 General options:
   
     -f, --fq, --fastq=<file>                                Reads file input
-    -i, --bwt-index=<file>                                  BWT directory name
+    -i, --bwt-index=<file>                                  Index directory name
+    --bam-format                                            BAM output format (otherwise, SAM format)
     -o, --outdir=<file>                                     Output directory
     --prefix=<string>                                       File prefix name
   
