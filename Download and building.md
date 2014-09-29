@@ -13,7 +13,7 @@ Once _**git**_ installed, you download the project by by invoking the following 
     git submodule update --init
 
 ## Building
-For the most recent HPG Aligner version, choose the 'master' Git branch (both for the hpg-libs and HPG Aligner):
+For a HPG Aligner's stable version, choose the git branch _master_, both for hpg-aligner and hpg-libs. The branch _develop_ contains the most recent HPG Alinger version.
 
     cd lib/hpg-libs
     git checkout master
@@ -21,15 +21,25 @@ For the most recent HPG Aligner version, choose the 'master' Git branch (both fo
     git checkout master
 
 
-To build the HPG Aligner application you need **GCC, Scons, zlib, curl, xml, curses, gsl and check**. If some of they are not install in your system, you can try:
+To build the HPG Aligner application you need to install in your system:
+* the libraries:
+    * zlib
+    * curl
+    * xml
+    * curse
+    * gsl
+    * check
+* and te applications:
+    * gcc
+    * scons
 
-For Ubuntu and Debian:
+For Ubuntu and Debian, you can install them using the following commands:
 
     apt-get install gcc
     apt-get install scons   
     apt-get install zlib1g-dev libcurl4-gnutls-dev libxml2-dev libncurses5-dev libgsl0-dev check
 
-For Centos and Fedora:
+Anf foror Centos and Fedora:
     
     yum install gcc
     yum install scons
