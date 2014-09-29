@@ -12,6 +12,15 @@ and two commmands to align reads into the reference genome depending on the inpu
 
 The following sections describe the parameters used by each command.
 
+### The _build-sa-index_ command
+
+    ./hpg-aligner build-sa-index
+
+The command line options for the _build-sa-index_ command are:
+  
+    -g, --ref-genome=<file>       Reference genome
+    -i, --bwt-index=<directory>   SA directory name
+
 ### The _build-bwt-index_ command
 
     ./hpg-aligner build-bwt-index
@@ -21,15 +30,6 @@ The command line options for the _build-bwt-index_ command are:
     -g, --ref-genome=<file>       Reference genome
     -i, --bwt-index=<directory>   BWT directory name
     -r, --index-ratio=<int>       BWT index ratio of compression
-
-### The _build-sa-index_ command
-
-    ./hpg-aligner build-sa-index
-
-The command line options for the _build-sa-index_ command are:
-  
-    -g, --ref-genome=<file>       Reference genome
-    -i, --bwt-index=<directory>   SA directory name
 
 ### The _dna_ command
 
@@ -46,8 +46,7 @@ General options:
   
 Pair mode options:
   
-    --fq2, --fastq2=<file>                                  Reads file input #2 (for paired mode)
-    --paired-mode=<int>                                     Pair mode: 0 = single-end, 1 = paired-end, 2 = mate-pair [Default 0]
+    -j, --fq2, --fastq2=<file>                                  Reads file input #2 (for paired mode)
     --paired-min-distance=<int>                             Minimum distance between pairs
     --paired-max-distance=<int>                             Maximum distance between pairs
 
@@ -101,7 +100,6 @@ RNA-seq specific options:
 Pair mode options:
   
     --fq2, --fastq2=<file>                                  Reads file input #2 (for paired mode)
-    --paired-mode=<int>                                     Pair mode: 0 = single-end, 1 = paired-end, 2 = mate-pair [Default 0]
     --paired-min-distance=<int>                             Minimum distance between pairs
     --paired-max-distance=<int>                             Maximum distance between pairs
 
