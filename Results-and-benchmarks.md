@@ -1,14 +1,18 @@
 ## DNA read alignment
 
-Benchmarks were performed in a high-end machine with two hexa-core Intel Xeon E5645 2.40GHz CPUs and 48GB of memory. All executions were done using the 12 cores available and memory use was monitored. Benchmark results comparing HPG Aligner to BWA MEM and Bowtie2.
+Benchmarks were performed in a high-end machine with two hexa-core Intel Xeon E5645 2.40GHz CPUs and 48GB of memory. All executions were done using the 12 cores available and memory use was monitored. Benchmark results comparing HPG Aligner 2.0, BWA MEM 0.7.5a and Bowtie2 2.1.0.
 
 ### Sensitivity and specificity
 
-To study sensitiviy and specificty, we use [wgsim](https://github.com/lh3/wgsim) with the lastest update wgsim_eval.pl to generate a ROC-like curve. The read set was simulated with a base error rate of 0.1%, muation rate of 0.1 and 1%, and indles of 0.2%. The dataset contains 2 million reads of length 125.
+To study sensitiviy and specificty, we use [wgsim](https://github.com/lh3/wgsim) with the lastest update wgsim_eval.pl to generate a ROC-like curve. The read set was simulated with a base error rate of 0.1%, mutation rate of 0.1, 1 and 1.5%, and indels of 0.2%. The dataset contains 2 million pair reads of length 125 and 150.
 
-![ROC curve (125bp reads, mutation 0.1%)](https://github.com/opencb/hpg-aligner/wiki/images/_125nt_e0.001_m0.001_i0.15.bwa.hpg.bowtie2.jpg)
+![ROC curve (150bp reads, mutation 1%)](images/_150nt_r0.01_R0.002_e0.001.bwa.hpg.bowtie2.jpg)
 
-![ROC curve (125bp reads, mutation 1%)](https://github.com/opencb/hpg-aligner/wiki/images/_125nt_e0.001_m0.01_i0.15.bwa.hpg.bowtie2.jpg)
+![ROC curve (150bp reads, mutation 1.5%)](images/_150nt_r0.015_R0.002_e0.001.bwa.hpg.bowtie2.jpg)
+
+![ROC curve (125bp reads, mutation 0.1%)](images/_125nt_e0.001_m0.001_i0.15.bwa.hpg.bowtie2.jpg)
+
+![ROC curve (125bp reads, mutation 1%)](images/_125nt_e0.001_m0.01_i0.15.bwa.hpg.bowtie2.jpg)
 
 
 ### Mapping times
