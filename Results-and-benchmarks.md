@@ -1,6 +1,6 @@
 ## DNA read alignment
 
-Benchmarks were performed in a high-end machine with two hexa-core Intel Xeon E5645 2.40GHz CPUs and 48GB of memory. All executions were done using the 12 cores available and memory use was monitored. Benchmark results comparing HPG Aligner to BWA MEM and Bowtie2.
+Benchmarks were performed in a high-end machine with two hexa-core Intel Xeon E5645 2.40GHz CPUs and 48GB of memory. All executions were done using the 12 cores available and memory use was monitored. Benchmark results comparing HPG Aligner 2.0, BWA MEM 0.7.5a and Bowtie2 2.1.0.
 
 ### Sensitivity and specificity
 
