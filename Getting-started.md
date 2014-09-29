@@ -24,7 +24,7 @@ HPG Aligner binary is assumed to be in the same directory than data in this tuto
 
 #### Building the index
 
-Before mapping, we need to create the index. HPG Aligner is the fastest tool creating index, we use multi-thread implementation to speed up this process, this process may take some time and need a lot memory depending on the size of the genome. You should not have any problem with this chromosome. You need to execute the command **_build-sa-index_** and to specify the FASTA genome and the output directory for the index:
+Before mapping, we need to create the index. HPG Aligner is one of the fastest tools creating index, we use multi-thread implementation to speed up this process, this process may take some time and need a lot memory depending on the size of the genome. You should not have any problem with this chromosome. You need to execute the command **_build-sa-index_** and to specify the FASTA genome and the output directory for the index:
 
     mkdir chr20-index
     ./hpg-aligner build-sa-index -g Homo_sapiens.GRCh37.70.dna.chromosome.20.fa -i chr20-index/
