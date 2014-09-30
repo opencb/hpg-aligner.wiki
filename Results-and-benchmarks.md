@@ -4,7 +4,7 @@ Benchmarks were performed in a high-end machine with two hexa-core Intel Xeon E5
 
 ### Sensitivity and specificity
 
-To study sensitiviy and specificty, we use [wgsim](https://github.com/lh3/wgsim) to generate simulated datasets and the lastest update wgsim_eval.pl to generate a ROC-like curve. Each dataset consists of 2 million paired-reads with two different read lengths of 125 and 150 base pairs, with a base error rate of 0.1% and indels of 0.2%., and a mutation rate of 1 and 1.5%, for 150 read length datasets, and mutation rate of 0.1 and 1% for 125bp read length datasets.
+To study sensitiviy and specificty, we use [wgsim](https://github.com/lh3/wgsim) to generate simulated datasets and the lastest update wgsim_eval.pl to generate a ROC-like curve. Each dataset consists of 2 million paired-reads with two different read lengths of 125 and 150 base pairs (bps), with a base error rate of 0.1% and indels of 0.2%., and a mutation rate of 1 and 1.5%, for 150 read length datasets, and mutation rate of 0.1 and 1% for 125bp read length datasets.
 
 **Results for read lengths of 150 bp**
 ![ROC curve (150bp reads, mutation 1%)](images/_150nt_r0.01_R0.002_e0.001.bwa.hpg.bowtie2.jpg)
