@@ -6,7 +6,7 @@ Most significant past releases and features are described below.
 The main change in this release was a new index implementation based on **_Suffix Arrays (SA)_**, this allowed a much higher performance at the cost of a higher memory consumption which is affordable by current high-end nodes.
 Other significant improvements in this release include a much higher sensitivity and specificity by improving the alignment quality and the possibility of aligning reads with adaptors. HPG Aligner also performs an indel realignment of mappings and a base quality score recalibration.
 
-From the list below, you can download the HPG Aligner v2.0 binaries for Debian, Ubuntu, Fedora and Centos distributions. OS versions shown on the list are the the minimum versions supported.
+Select a link of the list below to download the HPG Aligner v2.0 binary for Debian, Ubuntu, Fedora and Centos distributions. OS versions shown on the list are the the minimum versions supported.
 
 * [Ubuntu 14.04 LTS x86_64](bin/hpg-aligner-2.0.0-Ubuntu_14.04_LTS-x86_64)
 * [Centos 6.5 x86_64](bin/hpg-aligner-2.0.0-Centos_6.5-x86_64)
