@@ -101,7 +101,8 @@ RNA-seq specific options:
   
     --max-intron-size=<int>                                 Maximum intron size
     --min-intron-size=<int>                                 Minimum intron size
-    --min-score=<int>                                    Minimum score for valid mappings
+    --min-score=<int>                                       Minimum score for valid mappings
+    --transcriptome-file=<file>                             Transcriptome file to help search splice junctions
 
 Pair mode options:
   
