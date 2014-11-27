@@ -71,7 +71,7 @@ The execution should not take too much time as files are small, if you have a mu
 The output file containing the resulting mappings is located in the folder specified by the parameter **_-o_**, in our case, the folder _mapped_:
 
     ls -l mapped
-    out.sam
+    alignments.sam
 
 As you can see, by default SAM is the output file format, but by using the parameter **_--bam-format_** the output format will be BAM. This parameter turns the process slower.
 
