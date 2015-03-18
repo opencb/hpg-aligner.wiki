@@ -35,12 +35,13 @@ To build the HPG Aligner application you need to install in your system:
     * _**curse**_
     * _**gsl**_
     * _**check**_
+    * _**tcmalloc**_ (only for MPI)
+
 
 * and the applications:
     * _**gcc**_
     * _**scons**_
-
-To build the MPI HPG Aligner application you need to install in your system the other libraries and applications and _**mvapich2**_ or _**openMPI**_ and _**tcmalloc**_ library.
+    * _**mvapich2**_ or _**openMPI**_ (only for MPI)
 
 For Ubuntu and Debian, you can install them using the following commands:
 
