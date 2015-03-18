@@ -23,7 +23,7 @@ For a HPG Aligner's stable version, choose the git branch _master_, both for hpg
 For MPI HPG Aligner (only available for RNA)  choose the git branch _develop-mpi_
 
     cd lib/hpg-libs
-    git checkout develop-mpi
+    git checkout master
     cd ../..
     git checkout develop-mpi
 
