@@ -40,6 +40,10 @@ To build the HPG Aligner application you need to install in your system:
     * _**gcc**_
     * _**scons**_
 
+To build the MPI HPG Aligner application you need to install in your system the other libraries and applications and:
+    * _**mvapich2**_ or _**openMPI**_
+    * _**Tcmalloc**_
+
 For Ubuntu and Debian, you can install them using the following commands:
 
     apt-get install gcc
@@ -55,6 +59,8 @@ Anf foror Centos and Fedora:
 Finally, use Scons to build the HPG Aligner application:
 
     scons
+
+To build MPI HPG Aligner
 
 If the compliation succeeds, the binary _**hpg-aligner**_ will be created in the folder _bin_:
 
