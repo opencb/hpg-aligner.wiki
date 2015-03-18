@@ -63,8 +63,6 @@ or for MPI HPG Aligner
 
     scons compiler=mpicc
 
-To build MPI HPG Aligner
-
 If the compliation succeeds, the binary _**hpg-aligner**_ will be created in the folder _bin_:
 
     bin/hpg-aligner
