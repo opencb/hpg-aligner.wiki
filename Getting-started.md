@@ -187,6 +187,6 @@ Example for run with MPI RNA and four nodes:
 
  **_ATENTION_**: Mvapich2 has an incompatibility with tcmalloc. You can install mvapich2 with _--disable-registration-cache_ option or before you run MPI HPG Aligner execute this:
 
-    export MV2_USE_LAZY_MEM_UNREGISTER=0"
+    export MV2_USE_LAZY_MEM_UNREGISTER=0
 
  If you compile MPI HPG Aligner without tcmalloc the perferomance will be degraded.
