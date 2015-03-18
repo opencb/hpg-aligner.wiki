@@ -59,6 +59,10 @@ Finally, use Scons to build the HPG Aligner application:
 
     scons
 
+or for MPI 
+
+    scons compiler=mpicc
+
 To build MPI HPG Aligner
 
 If the compliation succeeds, the binary _**hpg-aligner**_ will be created in the folder _bin_:
