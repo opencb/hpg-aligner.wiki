@@ -171,3 +171,19 @@ In addtion to the _alignments.sam_ that contains the found mappings, the mode RN
 For paired-end mapping, use the parameter _**-j**_:
 
     ./hpg-aligner rna -f test_1.fq -j test_2.fq -i chr20-index -o mapped
+
+
+#### MPI RNA-seq Aligning
+
+you can follow the same steps that RNA-seq Aligning, but you should run the application with "mpirun" command. The number of process must be one more than the nodes that will be used (if you want use two nodes the number of process must be three) and the first and last process should be run in the same node:
+    A) Run with MPI Rna BWT Index
+
+        Example, run with BWT Index and two nodes:
+
+          $ mpirun -np 3 -hosts compute-0,compute-1,compute-0 ./bin/hpg-aligner rna -i /home/user/BWT_INDEX/ -f reads.fq
+
+    B) Run with MPI Rna SA Index
+
+        Example, run with SA Index and four nodes:
+
+          $ mpirun -np 5 -hosts compute-0,compute-1,compute-2,compute-3,compute-0 ./bin/hpg-aligner rna -i /home/user/SA_INDEX/ -f reads.fq
