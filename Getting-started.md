@@ -185,7 +185,7 @@ Example for run with MPI Rna SA Index and four nodes:
 
     mpirun -np 5 -hosts compute-0,compute-1,compute-2,compute-3,compute-0 ./bin/hpg-aligner rna -i /home/user/SA_INDEX/ -f reads.fq
 
- ATENTION: Mvapich2 has an incompatibility with tcmalloc. You can install mvapich2 with "--disable-registration-cache" option or before you run MPI HPG Aligner execute this:
+ *ATENTION*: Mvapich2 has an incompatibility with tcmalloc. You can install mvapich2 with "--disable-registration-cache" option or before you run MPI HPG Aligner execute this:
 
     export MV2_USE_LAZY_MEM_UNREGISTER=0"
 
