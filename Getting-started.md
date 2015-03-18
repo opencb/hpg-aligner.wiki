@@ -175,7 +175,7 @@ For paired-end mapping, use the parameter _**-j**_:
 
 #### MPI RNA-seq Aligning
 
-You can follow the same steps that RNA-seq Aligning, but you should run the application with "mpirun" command. The number of process must be one more than the nodes that will be used (if you want use two nodes the number of process must be three) and the first and last process should be run in the same node:
+You can follow the same steps that RNA-seq Aligning, but you should run the application with _**mpirun**_ command. The number of process must be one more than the nodes that will be used (if you want use two nodes the number of process must be three) and the first and last process should be run in the same node:
 
 Example for run with MPI RNA and two nodes:
 
