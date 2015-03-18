@@ -49,7 +49,7 @@ For Ubuntu and Debian, you can install them using the following commands:
     apt-get install scons   
     apt-get install zlib1g-dev libcurl4-gnutls-dev libxml2-dev libncurses5-dev libgsl0-dev check
 
-Anf foror Centos and Fedora:
+And for Centos and Fedora:
     
     yum install gcc
     yum install scons
