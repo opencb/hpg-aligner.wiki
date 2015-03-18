@@ -59,7 +59,7 @@ Finally, use Scons to build the HPG Aligner application:
 
     scons
 
-or for MPI HPG Aligner
+or for MPI HPG Aligner:
 
     scons compiler=mpicc
 
