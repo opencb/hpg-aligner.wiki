@@ -181,7 +181,7 @@ Example for run with MPI RNA BWT Index and two nodes:
 
     mpirun -np 3 -hosts compute-0,compute-1,compute-0 ./bin/hpg-aligner rna -i /home/user/BWT_INDEX/ -f reads.fq
 
-Example for run with MPI Rna SA Index and four nodes:
+Example for run with MPI RNA SA Index and four nodes:
 
     mpirun -np 5 -hosts compute-0,compute-1,compute-2,compute-3,compute-0 ./bin/hpg-aligner rna -i /home/user/SA_INDEX/ -f reads.fq
 
