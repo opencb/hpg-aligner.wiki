@@ -35,7 +35,6 @@ To build the HPG Aligner application you need to install in your system:
     * _**curse**_
     * _**gsl**_
     * _**check**_
-    * _**tcmalloc**_ (only for MPI)
 
 
 * and the applications:
