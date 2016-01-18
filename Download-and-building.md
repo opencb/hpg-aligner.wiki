@@ -1,3 +1,33 @@
+## Prerequisites
+
+To build the HPG Aligner application you need to install in your system:
+* the libraries:
+    * _**zlib**_
+    * _**curl**_
+    * _**xml**_
+    * _**curse**_
+    * _**gsl**_
+    * _**check**_
+    * _**tcmalloc**_  (only for MPI)
+
+* and the applications:
+    * _**gcc**_
+    * _**scons**_
+    * _**mvapich2**_ or _**openMPI**_ (only for MPI)
+
+For Ubuntu and Debian, you can install them using the following commands:
+
+    apt-get install gcc
+    apt-get install scons   
+    apt-get install zlib1g-dev libcurl4-gnutls-dev libxml2-dev libncurses5-dev libgsl0-dev check
+
+And for Centos and Fedora:
+    
+    yum install gcc
+    yum install scons
+    yum install zlib-devel libcurl-devel libxml2-devel ncurses-devel gsl-devel check-devel
+
+
 ## Download
 In order to download the project from the GitHub repository, you need to install _**git**_ in your system.
 * To install _**git**_ in Ubuntu and Debian systems, run:
@@ -26,33 +56,6 @@ For MPI HPG Aligner (only available for RNA)  choose the git branch _develop-mpi
     git checkout develop-mpi
     cd ../..
     git checkout develop-mpi
-
-To build the HPG Aligner application you need to install in your system:
-* the libraries:
-    * _**zlib**_
-    * _**curl**_
-    * _**xml**_
-    * _**curse**_
-    * _**gsl**_
-    * _**check**_
-    * _**tcmalloc**_  (only for MPI)
-
-* and the applications:
-    * _**gcc**_
-    * _**scons**_
-    * _**mvapich2**_ or _**openMPI**_ (only for MPI)
-
-For Ubuntu and Debian, you can install them using the following commands:
-
-    apt-get install gcc
-    apt-get install scons   
-    apt-get install zlib1g-dev libcurl4-gnutls-dev libxml2-dev libncurses5-dev libgsl0-dev check
-
-And for Centos and Fedora:
-    
-    yum install gcc
-    yum install scons
-    yum install zlib-devel libcurl-devel libxml2-devel ncurses-devel gsl-devel check-devel
 
 Finally, use Scons to build the HPG Aligner application:
 
